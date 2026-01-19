@@ -1,0 +1,7 @@
+{
+  "name": "arpa-de-david",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
